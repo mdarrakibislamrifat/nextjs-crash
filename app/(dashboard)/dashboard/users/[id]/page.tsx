@@ -2,7 +2,7 @@
 
 const Page = ({ params }: { params: { id: string } }) => {
     return (
-        <div>Users Details Page {params.id}</div>
+        <div>Users Profile {params.id}</div>
     )
 }
 
